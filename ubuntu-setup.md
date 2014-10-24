@@ -33,3 +33,6 @@ Ensure backed-up `.ssh/authorized_keys` are copied back into `~/.ssh/` before cl
 
 Test by sshing to the server in a new tab. If you can log in, the key is where it needs to be, and existing tabs may be closed safely.
 
+### reference
+
+<https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04>
