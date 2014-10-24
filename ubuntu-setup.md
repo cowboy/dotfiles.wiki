@@ -1,5 +1,7 @@
 (tested with 14.04.1 LTS)
 
+## root user tab
+
 ```bash
 ssh root@aaa.bbb.ccc.ddd
 
@@ -15,14 +17,19 @@ sed -i.bak -r 's/^(PermitRootLogin) .*/\1 no/;s/#(PasswordAuthentication) yes/\1
 reload ssh
 ```
 
-## new terminal tab
+## normal user tab
 
 ```bash
 ssh aaa.bbb.ccc.ddd
-sudo date # this should work!
+
+sudo date # If this works, root tab can be closed.
 
 bash -c "$(curl -fsSL https://bit.ly/cowboy-dotfiles)" && source ~/.bashrc
-
-# IMPORTANT: restore backed-up .ssh/authorized_keys!
-# if you can log in in a new tab, root tab may be closed safely
 ```
+
+## CRITICALLY IMPORTANT NOTE
+
+Ensure backed-up `.ssh/authorized_keys` are copied back into `~/.ssh/` before closing all tabs!
+
+Test by sshing to the server in a new tab. If you can log in, the key is where it needs to be, and existing tabs may be closed safely.
+
