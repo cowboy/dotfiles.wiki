@@ -44,6 +44,8 @@ sudo date
 
 ### Install dotfiles
 
+Note: if you're not me, this step will be [slightly different](https://github.com/cowboy/dotfiles#heed-this-critically-important-warning-before-you-install)!
+
 ```bash
 bash -c "$(curl -fsSL https://bit.ly/cowboy-dotfiles)" && source ~/.bashrc
 ```
