@@ -19,8 +19,8 @@ apt-get -qq -y update && apt-get -qq -y dist-upgrade
 
 ```bash
 user=cowboy
-adduser $user --gecos '' && adduser $user sudo
-sed -i.bak -r 's/^(PermitRootLogin) .*/\1 no/;$a\\nUseDNS no\nAllowUsers '$user /etc/ssh/sshd_config
+adduser $user --gecos '' && adduser $user sudo && \
+sed -i.bak -r 's/^(PermitRootLogin) .*/\1 no/;$a\\nUseDNS no\nAllowUsers '$user /etc/ssh/sshd_config && \
 reload ssh
 ```
 
