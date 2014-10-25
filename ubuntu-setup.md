@@ -24,6 +24,10 @@ sed -i.bak -r 's/^(PermitRootLogin) .*/\1 no/;$a\\nUseDNS no\nAllowUsers '$user 
 reload ssh
 ```
 
+### Don't close this tab
+
+If anything went wrong, this tab is where you'll fix things! Leave this tab open until everything is done, and you've verified that everything works.
+
 ## "primary" user tab
 
 ### Login
