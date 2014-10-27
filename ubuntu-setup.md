@@ -1,3 +1,5 @@
+For context, see the general dotfiles [installation instructions](https://github.com/cowboy/dotfiles#installation).
+
 (tested with 14.04.1 LTS)
 
 ## "root" user tab
