@@ -13,7 +13,7 @@ ssh root@aaa.bbb.ccc.ddd
 ### Update APT
 
 ```bash
-export DEBIAN_FRONTEND=noninteractive
+export DEBIAN_FRONTEND=noninteractive && \
 apt-get -qq -y update && apt-get -qq -y dist-upgrade
 ```
 
@@ -25,6 +25,8 @@ adduser $user --gecos '' && adduser $user sudo && \
 sed -i.bak -r 's/^(PermitRootLogin) .*/\1 no/;$a\\nUseDNS no\nAllowUsers '$user /etc/ssh/sshd_config && \
 reload ssh
 ```
+
+(you'll need to enter a password)
 
 ### Don't close this tab
 
