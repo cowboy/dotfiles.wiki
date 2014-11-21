@@ -2,6 +2,15 @@ For context, see the general dotfiles [installation instructions](https://github
 
 (tested with 14.04.1 LTS)
 
+## NOTE THAT THESE INSTRUCTIONS HAVE BEEN REPLACED WITH THIS ANSIBLE PLAYBOOK
+
+<https://github.com/cowboy/dotfiles/blob/master/ansible/roles/ubuntu.yml>
+
+--
+--
+--
+--
+
 ## "root" user tab
 
 ### Login
