@@ -2,9 +2,9 @@
 
 ### Disable soft right-click button
 
-* Edit `/usr/share/X11/xorg.conf.d/50-synaptics.conf`
-* Comment out 2 `Option` lines as in the following code
-* Reboot (?)
+1. Edit `/usr/share/X11/xorg.conf.d/50-synaptics.conf`
+2. Comment out 2 `Option` lines as in the following code
+3. Reboot (?)
 
 ```
 # This option enables the bottom right corner to be a right button on clickpads
@@ -18,3 +18,7 @@ Section "InputClass"
         # Option "SecondarySoftButtonAreas" "58% 0 0 15% 42% 58% 0 15%"
 EndSection
 ```
+
+References:
+* https://wiki.archlinux.org/index.php/Touchpad_Synaptics
+* https://wiki.ubuntu.com/X/Config
